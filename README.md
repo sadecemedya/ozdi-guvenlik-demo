@@ -1,15 +1,31 @@
 # Öz D-İ Özel Güvenlik — Yeniden Tasarım Demosu
 
-Sadece Medya tarafından ozdiguvenlik.com için hazırlanmış tasarım önerisi. Onaydan sonra mevcut WordPress sitesine, sayfa adresleri korunarak uygulanacaktır.
+Sadece Medya tarafından ozdiguvenlik.com için hazırlanmış tasarım önerisi. Onaydan sonra mevcut WordPress sitesine uygulanacaktır.
 
-**Canlı demo:** https://sadecemedya.github.io/ozdi-guvenlik-demo/
+## Demoyu inceleyin
+- **Anasayfa:** https://sadecemedya.github.io/ozdi-guvenlik-demo/
+- **Örnek eğitim sayfası:** https://sadecemedya.github.io/ozdi-guvenlik-demo/silahli-ozel-guvenlik-kurs-basvurusu/
 
-## Öne çıkanlar
+## Anasayfada neler var
 - **İki net yol:** "Güvenlik görevlisi olmak istiyorum" (kurs) ve "İşletmem için güvenlik istiyorum" (kurumsal hizmet).
-- **Sertifika kontrol:** Doğum tarihi + eğitim durumu → silahlı/silahsız uygunluk, uygun olunacak tarih, gerekli belgeler ve WhatsApp başvurusu.
-- **3 adımda başvuru:** Belge kontrol listesi (işaretledikçe ilerler).
-- **Eğitimler sekmesi:** 5 program, her birinin belgeleri ve başvuru düğmesi.
-- **Hızlı teklif:** Hizmet alanı, personel sayısı, süre, şehir → WhatsApp'a hazır mesaj.
-- Gerçek saha fotoğrafları, referans logoları, Google yorumları, duyurular, SSS, harita.
+- **Sertifika kontrol:** Doğum tarihi ve eğitim durumu girilince silahlı/silahsız uygunluk, uygun olunacak tarih, gerekli belgeler ve WhatsApp'tan başvuru.
+- **3 adımda başvuru:** İşaretledikçe ilerleyen belge kontrol listesi.
+- **Eğitimler:** 5 program sekmeler halinde; her birinin belgeleri ve başvuru düğmesi.
+- **Hızlı teklif:** Hizmet alanı, personel sayısı, süre ve şehir seçilince hazır WhatsApp mesajı.
+- Gerçek saha fotoğrafları, referans logoları, Google yorumları, duyurular, SSS ve harita.
 
-Saf HTML/CSS/JS. Fontlar: Clash Display + Satoshi (Fontshare).
+## Örnek eğitim sayfası
+- Sayfa adresi canlı siteyle aynı; başlıklar ve SEO metinleri **kelimesi kelimesine korunmuştur**.
+- "Bu sayfada" içindekiler bölümü, okurken sabit duran başvuru formu (belge yükleme + KVKK onayı).
+- Google için kurs ve sayfa yolu bilgisi (yapılandırılmış veri).
+
+## WordPress'e geçişte
+- Tüm sayfa adresleri, SEO metinleri ve Rank Math ayarları korunur; Google sıralaması etkilenmez.
+- Başvuru formları ve sertifika kontrol aracı çalışmaya devam eder.
+- Kullanılmayan eklentiler temizlenir, kalanlar güncellenir (öncesinde tam yedek alınır).
+- Site daha hızlı açılacak şekilde sadeleştirilir.
+
+> Demodaki formlar gönderim yapmaz; WordPress'te mevcut başvuru formlarına bağlanacaktır.
+
+---
+Web sitesi [Sadece Medya](https://www.sadecemedya.com) tarafından hazırlanmıştır.
