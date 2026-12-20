@@ -22,7 +22,7 @@ const EGITIMLER = [
   { id: "silahli", ad: "Silahlı temel eğitim", baslik: "Silahlı Özel Güvenlik Eğitimi",
     metin: "Silah taşıyarak görev yapmak isteyenler için temel eğitim. Güvenlik hukuku, kriz yönetimi ve uygulamalı atış eğitiminin ardından yazılı ve atış sınavına girersiniz.",
     kim: "22 yaş üstü, en az lise mezunu", sinav: "Yazılı sınav + atış", belge: TEMEL_BELGE,
-    link: "https://ozdiguvenlik.com/silahli-ozel-guvenlik-kurs-basvurusu/" },
+    link: "silahli-ozel-guvenlik-kurs-basvurusu/" },
   { id: "silahsiz", ad: "Silahsız temel eğitim", baslik: "Silahsız Özel Güvenlik Eğitimi",
     metin: "AVM, hastane, site ve organizasyonlarda silahsız görev yapmak için temel eğitim. Kursu tamamlayıp yazılı sınavı geçtiğinizde silahsız sertifika alırsınız.",
     kim: "19 yaş üstü, en az ortaokul mezunu", sinav: "Yazılı sınav", belge: TEMEL_BELGE,
